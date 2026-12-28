@@ -1,0 +1,20 @@
+name: share_tools_ui
+description: "Shared design system, theme, and reusable UI widgets across ShareTools Android and Web."
+version: 0.1.0
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.10.3
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  share_tools_core:
+    path: ../share_tools_core
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

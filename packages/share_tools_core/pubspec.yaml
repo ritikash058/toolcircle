@@ -1,0 +1,21 @@
+name: share_tools_core
+description: "Shared domain models, configuration, formatters, and Supabase service for ShareTools."
+version: 0.1.0
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.10.3
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.3
+  intl: ^0.20.3
+  supabase_flutter: ^2.18.6
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
