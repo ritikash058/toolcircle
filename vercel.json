@@ -1,0 +1,8 @@
+{
+  "installCommand": "true",
+  "buildCommand": "bash vercel-build.sh",
+  "outputDirectory": "apps/share_tools/build/web",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
